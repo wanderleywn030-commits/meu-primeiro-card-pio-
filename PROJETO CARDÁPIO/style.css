@@ -1,0 +1,26 @@
+body {
+    background-color:orange;
+} 
+img {
+    width: 1400px;
+    height: 600px;
+}
+
+h1 { 
+  text-align: center;
+}
+h2 {
+  margin-left: 30px;
+}
+li {
+  font-size:22px;
+}
+li {
+  line-height:2;
+}
+footer {
+     display: flex;
+    justify-content: center;
+    gap: 30px;
+    font-weight: normal;
+}
